@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#121210" />
+  <meta name="description"
+    content="Muthukumar K — Third-year B.Tech Information Technology student at Rathinam Institute of Technology, Coimbatore. Portfolio featuring JavaScript and MongoDB web applications." />
+  <title>Muthukumar K — Software Developer Portfolio</title>
+
+  <!-- Typography: Syne / Space Grotesk (Display), Plus Jakarta Sans / Inter (UI), JetBrains Mono (Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome 6 Free Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Primary Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Accessible Skip Navigation Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Reading Scroll Progress Indicator -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Ambient Obsidian Architectural Background (Zero Blue) -->
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb-emerald" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb-amber" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       STICKY NAVIGATION BAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo" aria-label="Muthukumar K Home">
+        <span class="logo-mark" aria-hidden="true">MK</span>
+        <span class="logo-text">
+          <span class="logo-name">Muthukumar K</span>
+          <span class="logo-role-tag">B.Tech IT</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-utilities">
+        <!-- Keyboard-First Command Palette Trigger -->
+        <button class="cmd-trigger" id="cmd-trigger" type="button" aria-label="Open quick command palette (Ctrl+K)"
+          title="Quick Command Palette (Ctrl+K or /)">
+          <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+          <span class="cmd-label">Menu</span>
+          <kbd class="cmd-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Mobile Hamburger Menu Toggle -->
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Seeking Software Development Internships</span>
+          </div>
+
+          <p class="hero-eyebrow">
+            <span class="mono-accent">&gt;_</span> Portfolio / Profile
+          </p>
+
+          <h1 class="hero-name">MUTHUKUMAR K</h1>
+
+          <p class="hero-role">
+            B.Tech Information Technology Student <span class="divider-pipe">|</span> Aspiring Software Developer
+          </p>
+
+          <!-- Dynamic Typing Role Line -->
+          <div class="hero-typing-bar" aria-live="polite">
+            <span class="typing-label">const focus =</span>
+            <span class="typing-quote">"<span class="typing-text" id="typing-text"></span>"</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-intro">
+            Hello! I'm Muthukumar K, a third-year B.Tech Information Technology student
+            passionate about software development and building practical web applications.
+            I enjoy learning new technologies, solving problems, and developing
+            user-friendly applications using JavaScript and MongoDB.
+          </p>
+
+          <!-- Primary CTA Controls -->
+          <div class="hero-actions">
+            <a href="assets/Muthukumar_K_Resume.pdf" download="Muthukumar_K_Resume.pdf"
+              class="btn btn-primary magnetic-btn" id="download-resume-btn">
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="assets/Muthukumar_K_Resume.pdf" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline magnetic-btn" id="view-resume-btn">
+              <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+              <span>View Resume</span>
+            </a>
+
+            <a href="#projects" class="btn btn-secondary magnetic-btn">
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              <span>View My Projects</span>
+            </a>
+          </div>
+
+          <!-- Social Links + Quick Shortcut Hint -->
+          <div class="hero-bottom-bar">
+            <div class="hero-socials">
+              <a href="https://github.com/muthukumark0908-art" target="_blank" rel="noopener noreferrer"
+                class="social-chip" aria-label="GitHub Profile">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+                <i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i>
+              </a>
+
+              <a href="https://www.linkedin.com/in/muthukumar-k-341a5b42b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank" rel="noopener noreferrer" class="social-chip"
+                aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+                <i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <span class="shortcut-hint">
+              Press <kbd>/</kbd> for quick navigation
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Visual Column: Profile Frame + Interactive Developer Spec Card -->
+        <div class="hero-aside reveal">
+          <div class="profile-showcase tilt-card">
+            <div class="profile-frame-glow" aria-hidden="true"></div>
+            <div class="profile-surface">
+              <!--
+                HOW TO ADD YOUR PROFILE IMAGE:
+                1. Save your photo as "assets/profile.jpg".
+                2. Replace the "src" below with "assets/profile.jpg".
+              -->
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 420'%3E%3Cdefs%3E%3ClinearGradient id='stoneBg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23181715'/%3E%3Cstop offset='100%25' stop-color='%2323211d'/%3E%3C/linearGradient%3E%3ClinearGradient id='earthAcc' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%238da389'/%3E%3Cstop offset='100%25' stop-color='%23cfa072'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='420' height='420' fill='url(%23stoneBg)'/%3E%3Ccircle cx='210' cy='155' r='62' fill='url(%23earthAcc)' opacity='0.14' stroke='url(%23earthAcc)' stroke-width='2'/%3E%3Cpath d='M100 355c0-64 49-110 110-110s110 46 110 110' fill='url(%23earthAcc)' opacity='0.11' stroke='url(%23earthAcc)' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='210' y='168' text-anchor='middle' fill='%23ede9e0' font-family='Arial, sans-serif' font-size='42' font-weight='700'%3EMK%3C/text%3E%3Ctext x='210' y='388' text-anchor='middle' fill='%23aca69a' font-family='monospace' font-size='13'%3EProfile Image Placeholder%3C/text%3E%3C/svg%3E"
+                alt="Muthukumar K — Profile Image Placeholder" class="profile-img" />
+            </div>
+
+            <!-- Interactive Code Telemetry Overlay -->
+            <div class="spec-window">
+              <div class="spec-window-bar">
+                <span class="dot dot-red" aria-hidden="true"></span>
+                <span class="dot dot-amber" aria-hidden="true"></span>
+                <span class="dot dot-emerald" aria-hidden="true"></span>
+                <span class="spec-filename">developer.profile.json</span>
+              </div>
+              <pre class="spec-code"><code>{
+  <span class="tok-key">"name"</span>: <span class="tok-str">"Muthukumar K"</span>,
+  <span class="tok-key">"degree"</span>: <span class="tok-str">"B.Tech IT (2028)"</span>,
+  <span class="tok-key">"cgpa"</span>: <span class="tok-num">7.78</span>,
+  <span class="tok-key">"location"</span>: <span class="tok-str">"Coimbatore, IN"</span>
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION (BENTO ARCHITECTURE)
+         ========================================================= -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // ABOUT ME</span>
+          <h2 class="section-title">Engineering Foundation &amp; Direction</h2>
+          <p class="section-subtitle">
+            Academic background, practical web development focus, and career goals.
+          </p>
+        </div>
+
+        <div class="about-bento">
+          <article class="surface-card spotlight-card about-narrative reveal">
+            <div class="card-kicker">
+              <i class="fa-solid fa-user-astronaut" aria-hidden="true"></i>
+              <span>Profile Summary</span>
+            </div>
+            <div class="about-copy">
+              <p>
+                I am a third-year B.Tech Information Technology student at
+                <strong>Rathinam Institute of Technology, Coimbatore</strong>.
+              </p>
+              <p>
+                I have hands-on academic project experience in web application development
+                using <strong>JavaScript</strong> and <strong>MongoDB</strong>, along with
+                foundational knowledge of <strong>HTML</strong>, <strong>CSS</strong>, and
+                <strong>Java</strong>.
+              </p>
+              <p>
+                I am interested in software development internships and entry-level
+                opportunities where I can improve my technical skills, contribute to
+                real-world projects, and grow as a developer.
+              </p>
+            </div>
+          </article>
+
+          <div class="about-metrics">
+            <article class="surface-card spotlight-card metric-tile reveal">
+              <div class="metric-icon">
+                <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="metric-label">Institution</span>
+                <h3 class="metric-value">Rathinam Institute of Technology, Coimbatore</h3>
+              </div>
+            </article>
+
+            <article class="surface-card spotlight-card metric-tile reveal">
+              <div class="metric-icon metric-icon-amber">
+                <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="metric-label">Academic Standing</span>
+                <h3 class="metric-value">Third Year – 5th Semester (CGPA: 7.78 / 10)</h3>
+              </div>
+            </article>
+
+            <article class="surface-card spotlight-card metric-tile reveal">
+              <div class="metric-icon">
+                <i class="fa-solid fa-compass" aria-hidden="true"></i>
+              </div>
+              <div>
+                <span class="metric-label">Target Opportunities</span>
+                <h3 class="metric-value">Software Development Internships &amp; Entry-Level Roles</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TECHNICAL SKILLS SECTION (INTERACTIVE FILTERABLE MATRIX)
+         ========================================================= -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // TECHNICAL SKILLS</span>
+          <h2 class="section-title">Technology Stack</h2>
+          <p class="section-subtitle">
+            Filter by domain to inspect languages, web standards, database, and tooling.
+          </p>
+        </div>
+
+        <!-- Category Filter Controls -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
+            All Stack
+          </button>
+          <button class="filter-btn" type="button" data-filter="languages" role="tab" aria-selected="false">
+            Programming Languages
+          </button>
+          <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">
+            Web Technologies
+          </button>
+          <button class="filter-btn" type="button" data-filter="database" role="tab" aria-selected="false">
+            Database
+          </button>
+          <button class="filter-btn" type="button" data-filter="tools" role="tab" aria-selected="false">
+            Tools &amp; Platforms
+          </button>
+        </div>
+
+        <div class="skills-matrix" id="skills-matrix">
+          <!-- Programming Languages -->
+          <article class="surface-card spotlight-card skill-card reveal" data-category="languages">
+            <div class="skill-card-head">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-js brand-js" aria-hidden="true"></i>
+              </div>
+              <span class="skill-cat-pill">Programming Languages</span>
+            </div>
+            <h3 class="skill-title">JavaScript</h3>
+            <p class="skill-meta">Core Language • Interactive Web &amp; Application Logic</p>
+            <div class="skill-meter" aria-label="JavaScript proficiency indicator">
+              <div class="skill-meter-fill" data-progress="84%"></div>
+            </div>
+          </article>
+
+          <article class="surface-card spotlight-card skill-card reveal" data-category="languages">
+            <div class="skill-card-head">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-java brand-java" aria-hidden="true"></i>
+              </div>
+              <span class="skill-cat-pill">Programming Languages</span>
+            </div>
+            <h3 class="skill-title">Java (Basics)</h3>
+            <p class="skill-meta">Foundational Knowledge • Core Syntax &amp; Concepts</p>
+            <div class="skill-meter" aria-label="Java Basics proficiency indicator">
+              <div class="skill-meter-fill" data-progress="55%"></div>
+            </div>
+          </article>
+
+          <!-- Web Technologies -->
+          <article class="surface-card spotlight-card skill-card reveal" data-category="web">
+            <div class="skill-card-head">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-html5 brand-html" aria-hidden="true"></i>
+              </div>
+              <span class="skill-cat-pill">Web Technologies</span>
+            </div>
+            <h3 class="skill-title">HTML5</h3>
+            <p class="skill-meta">Semantic Markup • Accessible Document Structure</p>
+            <div class="skill-meter" aria-label="HTML5 proficiency indicator">
+              <div class="skill-meter-fill" data-progress="88%"></div>
+            </div>
+          </article>
+
+          <article class="surface-card spotlight-card skill-card reveal" data-category="web">
+            <div class="skill-card-head">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-css3-alt brand-css" aria-hidden="true"></i>
+              </div>
+              <span class="skill-cat-pill">Web Technologies</span>
+            </div>
+            <h3 class="skill-title">CSS3</h3>
+            <p class="skill-meta">Responsive Layouts • Modern Styling &amp; Animations</p>
+            <div class="skill-meter" aria-label="CSS3 proficiency indicator">
+              <div class="skill-meter-fill" data-progress="85%"></div>
+            </div>
+          </article>
+
+          <!-- Database -->
+          <article class="surface-card spotlight-card skill-card reveal" data-category="database">
+            <div class="skill-card-head">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-leaf brand-mongo" aria-hidden="true"></i>
+              </div>
+              <span class="skill-cat-pill">Database</span>
+            </div>
+            <h3 class="skill-title">MongoDB</h3>
+            <p class="skill-meta">Document Database • CRUD &amp; Session Collections</p>
+            <div class="skill-meter" aria-label="MongoDB proficiency indicator">
+              <div class="skill-meter-fill" data-progress="80%"></div>
+            </div>
+          </article>
+
+          <!-- Tools & Platforms -->
+          <article class="surface-card spotlight-card skill-card reveal" data-category="tools">
+            <div class="skill-card-head">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-github brand-github" aria-hidden="true"></i>
+              </div>
+              <span class="skill-cat-pill">Tools &amp; Platforms</span>
+            </div>
+            <h3 class="skill-title">GitHub</h3>
+            <p class="skill-meta">Code Hosting • Repository Collaboration</p>
+            <div class="skill-meter" aria-label="GitHub proficiency indicator">
+              <div class="skill-meter-fill" data-progress="78%"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION (ARCHITECTURAL SHOWCASE + QUICK VIEW)
+         ========================================================= -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // PROJECTS</span>
+          <h2 class="section-title">Selected Engineering Work</h2>
+          <p class="section-subtitle">
+            Academic and personal web applications built with structured data and authentication flows.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Book Shelf CRUD -->
+          <article class="surface-card spotlight-card tilt-card project-card reveal">
+            <div class="project-card-top">
+              <div class="project-badge-icon">
+                <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              </div>
+              <span class="project-index">PRJ-01</span>
+            </div>
+
+            <h3 class="project-title">Book Shelf CRUD</h3>
+            <p class="project-desc">
+              Beginner MERN application with account login, server-side sessions, and
+              private book records. Includes CRUD data stored in a books collection and
+              session data stored separately.
+            </p>
+
+            <ul class="tech-tags" aria-label="Technologies used in Book Shelf CRUD">
+              <li>MongoDB</li>
+              <li>React</li>
+              <li>Express</li>
+              <li>Node.js</li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm inspect-project-btn" data-project="bookshelf">
+                <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+                <span>Details</span>
+              </button>
+
+              <!-- Replace href with your actual Book Shelf CRUD GitHub repository URL -->
+              <a href="https://github.com/your-github-username/book-shelf-crud" target="_blank"
+                rel="noopener noreferrer" class="btn btn-outline btn-sm placeholder-link">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub Repository</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Todo App — CRUD + Login -->
+          <article class="surface-card spotlight-card tilt-card project-card reveal">
+            <div class="project-card-top">
+              <div class="project-badge-icon">
+                <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+              </div>
+              <span class="project-index">PRJ-02</span>
+            </div>
+
+            <h3 class="project-title">Todo App — CRUD + Login</h3>
+            <p class="project-desc">
+              Built a multi-user todo application with account registration and login.
+              Users can create, view, edit, and delete their own todo items through
+              authenticated API routes.
+            </p>
+
+            <ul class="tech-tags" aria-label="Technologies used in Todo App">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm inspect-project-btn" data-project="todo">
+                <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+                <span>Details</span>
+              </button>
+
+              <!-- Replace href with your actual Todo App GitHub repository URL -->
+              <a href="https://github.com/your-github-username/todo-app-crud-login" target="_blank"
+                rel="noopener noreferrer" class="btn btn-outline btn-sm placeholder-link">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub Repository</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Portfolio Website -->
+          <article class="surface-card spotlight-card tilt-card project-card reveal">
+            <div class="project-card-top">
+              <div class="project-badge-icon">
+                <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+              </div>
+              <span class="project-index">PRJ-03</span>
+            </div>
+
+            <h3 class="project-title">Portfolio Website</h3>
+            <p class="project-desc">
+              Created a personal portfolio website using HTML and CSS to present profile
+              information and provide a web-based personal presence.
+            </p>
+
+            <ul class="tech-tags" aria-label="Technologies used in Portfolio Website">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm inspect-project-btn" data-project="portfolio">
+                <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+                <span>Details</span>
+              </button>
+
+              <!-- Replace href with your actual Portfolio Website GitHub repository URL -->
+              <a href="https://github.com/your-github-username/portfolio-website" target="_blank"
+                rel="noopener noreferrer" class="btn btn-outline btn-sm placeholder-link">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub Repository</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION (TIMELINE)
+         ========================================================= -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // EDUCATION</span>
+          <h2 class="section-title">Academic Timeline</h2>
+          <p class="section-subtitle">
+            Undergraduate degree progression and academic record.
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-entry">
+            <div class="timeline-node" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div class="surface-card spotlight-card timeline-panel">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-year-badge">Class of 2028</span>
+                  <h3 class="timeline-degree">B.Tech – Information Technology</h3>
+                  <p class="timeline-school">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <span>Rathinam Institute of Technology, Coimbatore</span>
+                  </p>
+                </div>
+
+                <div class="cgpa-showcase">
+                  <span class="cgpa-caption">CGPA</span>
+                  <span class="cgpa-score">7.78 <small>/ 10</small></span>
+                </div>
+              </div>
+
+              <div class="timeline-details-grid">
+                <div class="detail-cell">
+                  <span class="cell-label">Current Academic Status</span>
+                  <span class="cell-value">Third Year – 5th Semester</span>
+                </div>
+                <div class="detail-cell">
+                  <span class="cell-label">Graduation Year</span>
+                  <span class="cell-value">2028</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CERTIFICATIONS SECTION
+         ========================================================= -->
+    <section class="certifications section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // CERTIFICATIONS</span>
+          <h2 class="section-title">Verified Credentials</h2>
+          <p class="section-subtitle">
+            Completed foundational courses from IBM SkillsBuild.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- Certificate 1 -->
+          <article class="surface-card spotlight-card cert-card reveal">
+            <div class="cert-header">
+              <div class="cert-emblem" aria-hidden="true">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <span class="cert-issuer-tag">IBM SkillsBuild</span>
+            </div>
+
+            <h3 class="cert-name">Artificial Intelligence Fundamentals</h3>
+            <p class="cert-issued">
+              <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+              <span>16 September 2025</span>
+            </p>
+
+            <div class="cert-footer">
+              <!-- Replace href with your actual certificate URL when available -->
+              <a href="#certificate-link-placeholder" class="cert-action placeholder-link">
+                <span>Add / View Certificate Link</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Certificate 2 -->
+          <article class="surface-card spotlight-card cert-card reveal">
+            <div class="cert-header">
+              <div class="cert-emblem" aria-hidden="true">
+                <i class="fa-solid fa-certificate"></i>
+              </div>
+              <span class="cert-issuer-tag">IBM SkillsBuild</span>
+            </div>
+
+            <h3 class="cert-name">
+              Customer Engagement: Communication and Personality Dynamics
+            </h3>
+            <p class="cert-issued">
+              <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+              <span>16 September 2025</span>
+            </p>
+
+            <div class="cert-footer">
+              <!-- Replace href with your actual certificate URL when available -->
+              <a href="#certificate-link-placeholder" class="cert-action placeholder-link">
+                <span>Add / View Certificate Link</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Certificate 3 -->
+          <article class="surface-card spotlight-card cert-card reveal">
+            <div class="cert-header">
+              <div class="cert-emblem" aria-hidden="true">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <span class="cert-issuer-tag">IBM SkillsBuild</span>
+            </div>
+
+            <h3 class="cert-name">
+              Customer Engagement: Problem Solving and Process Controls
+            </h3>
+            <p class="cert-issued">
+              <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+              <span>17 September 2025</span>
+            </p>
+
+            <div class="cert-footer">
+              <!-- Replace href with your actual certificate URL when available -->
+              <a href="#certificate-link-placeholder" class="cert-action placeholder-link">
+                <span>Add / View Certificate Link</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 // CONTACT</span>
+          <h2 class="section-title">Start a Conversation</h2>
+          <p class="section-subtitle">
+            Available for software development internships, entry-level opportunities, and technical discussions.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact Information Panel -->
+          <div class="surface-card spotlight-card contact-panel reveal">
+            <h3>Direct Channels</h3>
+            <p class="panel-intro">
+              Reach out directly via email or phone, or copy contact details with one click.
+            </p>
+
+            <ul class="contact-items">
+              <li>
+                <div class="contact-icon-box">
+                  <i class="fa-solid fa-user" aria-hidden="true"></i>
+                </div>
+                <div class="contact-meta">
+                  <span class="contact-label">Name</span>
+                  <span class="contact-val">Muthukumar K</span>
+                </div>
+              </li>
+
+              <li>
+                <div class="contact-icon-box">
+                  <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                </div>
+                <div class="contact-meta">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-val">Coimbatore, Tamil Nadu, India</span>
+                </div>
+              </li>
+
+              <li>
+                <div class="contact-icon-box">
+                  <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                </div>
+                <div class="contact-meta">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+916383922659" class="contact-val contact-link">6383922659</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="6383922659" aria-label="Copy phone number"
+                  title="Copy phone number">
+                  <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                </button>
+              </li>
+
+              <li>
+                <div class="contact-icon-box">
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </div>
+                <div class="contact-meta">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:muthukumark0908@gmail.com" class="contact-val contact-link">
+                    muthukumark0908@gmail.com
+                  </a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="muthukumark0908@gmail.com"
+                  aria-label="Copy email address" title="Copy email address">
+                  <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                </button>
+              </li>
+            </ul>
+
+            <div class="contact-cta-row">
+              <a href="mailto:muthukumark0908@gmail.com" class="btn btn-primary magnetic-btn">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                <span>Email Me</span>
+              </a>
+
+              <div class="contact-social-row">
+                <a href="https://github.com/muthukumark0908-art" target="_blank" rel="noopener noreferrer"
+                  class="icon-btn" aria-label="GitHub Profile" title="GitHub Profile">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/muthukumar-k-341a5b42b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+                  class="icon-btn" aria-label="LinkedIn Profile"
+                  title="LinkedIn Profile">
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Validated Contact Form (No Fake Backend) -->
+          <div class="surface-card spotlight-card form-panel reveal">
+            <h3>Message Composer</h3>
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required />
+                  <span class="error-message" id="name-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email"
+                    required />
+                  <span class="error-message" id="email-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="e.g., Software Development Internship"
+                  required />
+                <span class="error-message" id="subject-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <div class="label-row">
+                  <label for="message">Message</label>
+                  <span class="char-counter" id="message-counter">0 / 500</span>
+                </div>
+                <textarea id="message" name="message" rows="4" maxlength="500" placeholder="Write your message..."
+                  required></textarea>
+                <span class="error-message" id="message-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Validate &amp; Prepare Email</span>
+              </button>
+
+              <!-- Transparent client-side status message -->
+              <div class="form-status" id="form-status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER SECTION
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-credit">Designed &amp; Developed by Muthukumar K</p>
+
+      <div class="footer-socials">
+        <a href="https://github.com/muthukumark0908-art" target="_blank" rel="noopener noreferrer"
+          class="icon-btn" aria-label="GitHub Profile">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/muthukumar-k-341a5b42b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+          class="icon-btn" aria-label="LinkedIn Profile">
+          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:muthukumark0908@gmail.com" class="icon-btn" aria-label="Email Muthukumar K">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Muthukumar K. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       NATIVE HTML5 DIALOG: PROJECT ARCHITECTURE DETAILS
+       ========================================================= -->
+  <dialog class="native-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+    <div class="dialog-surface">
+      <div class="dialog-header">
+        <span class="section-tag" id="project-dialog-tag">PROJECT DETAILS</span>
+        <button type="button" class="dialog-close" id="project-dialog-close" aria-label="Close project details">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <h3 class="dialog-title" id="project-dialog-title"></h3>
+      <p class="dialog-desc" id="project-dialog-desc"></p>
+      <div class="dialog-block">
+        <h4>Technologies Used</h4>
+        <ul class="tech-tags" id="project-dialog-tech"></ul>
+      </div>
+      <div class="dialog-block">
+        <h4>Key Highlights</h4>
+        <ul class="dialog-highlights" id="project-dialog-highlights"></ul>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- =========================================================
+       NATIVE HTML5 DIALOG: COMMAND PALETTE (Ctrl+K or /)
+       ========================================================= -->
+  <dialog class="native-dialog cmd-dialog" id="cmd-dialog" aria-label="Quick Command Palette">
+    <div class="dialog-surface cmd-surface">
+      <div class="cmd-search-row">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="text" id="cmd-input" placeholder="Type a command or section (e.g., projects, email, resume)..."
+          autocomplete="off" />
+        <kbd class="cmd-esc">ESC</kbd>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </dialog>
+
+  <!-- Back-to-Top Button -->
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Accessible Live Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Application Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
